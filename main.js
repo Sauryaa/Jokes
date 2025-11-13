@@ -1,6 +1,6 @@
 "use strict";
 
-const API_URL = "http://127.0.0.1:5000/api/v1/jokes";
+const API_URL = "https://jokesback-27le.onrender.com/api/v1/jokes";
 const NO_JOKES_MESSAGE =
   "There are no jokes in the chosen combination of languages and categories";
 
